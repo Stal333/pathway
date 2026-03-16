@@ -8,3 +8,6 @@ Containers
 Kubernetes
 Docker
 Cloud
+AWS
+Azure
+GCP
