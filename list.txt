@@ -1,0 +1,7 @@
+OOP
+SQL
+SE
+ERROR HANDLING
+Containers
+Kubernetes
+Docker
