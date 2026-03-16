@@ -1,7 +1,10 @@
+Foundations
 OOP
 SQL
 SE
 ERROR HANDLING
+Packaging
 Containers
 Kubernetes
 Docker
+Cloud
